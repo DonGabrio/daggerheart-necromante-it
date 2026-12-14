@@ -1,0 +1,107 @@
+{
+  "id": "daggerheart-necromante-it",
+  "title": "Necromante · Daggerheart IT",
+  "version": "1.0.0",
+  "description": "Classe homebrew di Chapo the Dog in italiano. Include Veggente della Morte, Comandante dei Non Morti, registro dei Servitori e carte di sottoclasse.",
+  "authors": [
+    {
+      "name": "Necromante · Adattamento italiano per il tavolo"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.364",
+    "verified": "14.371",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "daggerheart",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.13.6"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/servitori.mjs"
+  ],
+  "styles": [
+    "scripts/servitori.css"
+  ],
+  "packs": [
+    {
+      "name": "classes",
+      "label": "Classe e dotazione",
+      "type": "Item",
+      "path": "packs/classes",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "subclasses",
+      "label": "Sottoclassi e privilegi",
+      "type": "Item",
+      "path": "packs/subclasses",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "servitori",
+      "label": "Avanzamenti dei Servitori",
+      "type": "Item",
+      "path": "packs/servitori",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pedine",
+      "label": "Pedine dei Servitori",
+      "type": "Actor",
+      "path": "packs/pedine",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "guida",
+      "label": "Guida e carte",
+      "type": "JournalEntry",
+      "path": "packs/guida",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Necromante",
+      "color": "#503762",
+      "sorting": "m",
+      "packs": [
+        "guida",
+        "classes",
+        "subclasses",
+        "servitori",
+        "pedine"
+      ]
+    }
+  ],
+  "url": "https://github.com/DonGabrio/daggerheart-necromante-it",
+  "manifest": "https://raw.githubusercontent.com/DonGabrio/daggerheart-necromante-it/main/module.json",
+  "download": "https://raw.githubusercontent.com/DonGabrio/daggerheart-necromante-it/main/daggerheart-necromante-it-1.0.0.zip"
+}
