@@ -2,7 +2,7 @@
 
 Modulo amatoriale in italiano per Foundry VTT. Include la classe Necromante, le sottoclassi **Veggente della Morte** e **Comandante dei Non Morti**, il registro dei Servitori, le pedine e le carte.
 
-**Versione 1.1.0** · Foundry VTT 14 dalla build 364 · Sistema [Daggerheart di Foundryborne](https://foundryvtt.com/packages/daggerheart) dalla versione 2.13.6.
+**Versione 1.2.0** · Foundry VTT 14 dalla build 364 · Sistema [Daggerheart di Foundryborne](https://foundryvtt.com/packages/daggerheart) dalla versione 2.13.6.
 
 ## Installazione per il master
 
@@ -27,7 +27,15 @@ Per aggiornare il modulo, fai un backup del mondo e usa **Update** in **Add-on M
 
 **Se arrivi dalla 1.0**, apri il registro esistente e usa **Porta in scena**. Non ripetere il tiro. Le vecchie pedine manuali restano scollegate. Dopo aver verificato i PF, il GM può ritirarle dalla mappa. I testi di vecchie azioni sulla scheda possono ancora descrivere passaggi manuali già automatizzati.
 
-## Novità della 1.1.0
+## Immagini delle pedine nella 1.2.0
+
+Apri **Servitori → Immagini**. In **Applica a** scegli una pedina attiva, premi **Scegli immagine**, controlla l’anteprima e premi **Salva**. Se vuoi usarla anche per le prossime evocazioni dello stesso tipo, spunta **Salva anche come predefinita** prima di salvare.
+
+Puoi cambiare solo la predefinita scegliendo una voce sotto **Evocazioni future**, anche a registro vuoto. Ogni personaggio ha una preferenza separata per Servitori, Spettri e Golem. Le altre pedine attive mantengono il proprio aspetto. Per tornare alla grafica del modulo scegli la pedina o la predefinita, poi **Ripristina originale → Salva**.
+
+Scegli un file sul server Foundry, per esempio un PNG o un WebP. Se non hai i permessi per sfogliare i file, puoi incollare il percorso in Foundry fornito dal GM. Tieni le immagini personali fuori dalla cartella del modulo e lasciale al loro posto. [Guida ai file di Foundry](https://foundryvtt.com/article/file-picker/).
+
+## Funzioni della 1.1.0
 
 - **Servitori** con tre illustrazioni dedicate, permessi di movimento, PF sincronizzati, potenziamento e fusione dell’Orda nel Golem. I PNG del compendio servono come riserva manuale.
 - **Veggente** con vantaggio a Conoscenza tramite `/studia-non-morti` e +1 agli attacchi idonei contro non morti riconosciuti. Il GM può cambiare la classificazione di una pedina con `/non-morto`.
@@ -39,12 +47,12 @@ La guida nel modulo descrive anche le scelte affidate al tavolo, fra cui la disp
 
 ## Installazione manuale
 
-Scarica [lo ZIP della versione 1.1.0](https://raw.githubusercontent.com/DonGabrio/daggerheart-necromante-it/main/daggerheart-necromante-it-1.1.0.zip). A server spento, estrailo nella cartella dei dati utente in `Data/modules/daggerheart-necromante-it/`. Controlla che al suo interno si trovi direttamente `module.json`, quindi riavvia Foundry e attiva il modulo.
+Scarica [lo ZIP della versione 1.2.0](https://raw.githubusercontent.com/DonGabrio/daggerheart-necromante-it/main/daggerheart-necromante-it-1.2.0.zip). A server spento, estrailo nella cartella dei dati utente in `Data/modules/daggerheart-necromante-it/`. Controlla che al suo interno si trovi direttamente `module.json`, quindi riavvia Foundry e attiva il modulo.
 
 SHA-256 dello ZIP
 
 ~~~text
-1df61efaa18578edd1bf71a5eb2728aa14483c6289056073195855184deb677a
+a38776653fef06b9fce7e8b2dfc01c59c7929205497ea9acee02e477a35ca391
 ~~~
 
 ## Crediti
