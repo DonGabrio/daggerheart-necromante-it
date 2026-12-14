@@ -1,8 +1,8 @@
 # Necromante · Daggerheart IT
 
-Modulo amatoriale in italiano per Foundry VTT. Include la classe Necromante, le sottoclassi **Veggente della Morte** e **Comandante dei Non Morti**, il registro dei Servitori, le pedine e le carte.
+Modulo amatoriale in italiano per Foundry VTT. Include la classe Necromante, le sottoclassi **Veggente della Morte** e **Comandante dei Non Morti**, la comunità **La Veglia di Ossidiana**, il registro dei Servitori, le pedine e le carte.
 
-**Versione 1.2.0** · Foundry VTT 14 dalla build 364 · Sistema [Daggerheart di Foundryborne](https://foundryvtt.com/packages/daggerheart) dalla versione 2.13.6.
+**Versione 1.3.0** · Foundry VTT 14 dalla build 364 · Sistema [Daggerheart di Foundryborne](https://foundryvtt.com/packages/daggerheart) dalla versione 2.13.6.
 
 ## Installazione per il master
 
@@ -17,6 +17,16 @@ Modulo amatoriale in italiano per Foundry VTT. Include la classe Necromante, le 
 4. Come GM, digita `/verifica-necromante` in chat e controlla la notifica. Trovi la guida nel compendio **Necromante → Guida e carte**. Il comando `/servitori` apre il registro.
 
 Per aggiornare il modulo, fai un backup del mondo e usa **Update** in **Add-on Modules**. Il link del manifesto rimane invariato. Consulta anche la [guida ai moduli di Foundry](https://foundryvtt.com/article/modules/).
+
+## La Veglia di Ossidiana · Novità della 1.3.0
+
+In **Character Setup → Comunità** scegli **La Veglia di Ossidiana** con qualsiasi classe. La scheda riceve un solo **Protocollo di Rianimazione**. L’aggiornamento conserva le comunità già scelte.
+
+1. Se hai almeno uno Slot Armatura segnato, scegli **Riposo breve → Riparare l’armatura · Protocollo** e conferma. Consumi una normale mossa di riposo. Il sistema tira **1d6 + Fascia** una sola volta e ripara prima la tua armatura.
+2. Con i punti avanzati puoi liberare **uno slot a testa** a un massimo di **due alleati diversi** con armatura danneggiata. Seleziona solo chi partecipa al riposo. I punti inutilizzati si perdono.
+3. Le schede che controlli vengono aggiornate direttamente. Per le altre il GM riceve una richiesta privata in chat e preme **Conferma riparazioni dello sciame** durante il riposo. Se il GM è assente, i proprietari possono liberare manualmente gli slot indicati.
+
+Puoi usare il Protocollo una volta per riposo breve. Se confermi due riparazioni insieme, si risolve per primo. Per usarlo come seconda mossa, risolvi prima la riparazione ordinaria in chat e poi scegli il Protocollo.
 
 ## Al tavolo
 
@@ -47,12 +57,12 @@ La guida nel modulo descrive anche le scelte affidate al tavolo, fra cui la disp
 
 ## Installazione manuale
 
-Scarica [lo ZIP della versione 1.2.0](https://raw.githubusercontent.com/DonGabrio/daggerheart-necromante-it/main/daggerheart-necromante-it-1.2.0.zip). A server spento, estrailo nella cartella dei dati utente in `Data/modules/daggerheart-necromante-it/`. Controlla che al suo interno si trovi direttamente `module.json`, quindi riavvia Foundry e attiva il modulo.
+Scarica [lo ZIP della versione 1.3.0](https://raw.githubusercontent.com/DonGabrio/daggerheart-necromante-it/main/daggerheart-necromante-it-1.3.0.zip). A server spento, estrailo nella cartella dei dati utente in `Data/modules/daggerheart-necromante-it/`. Controlla che al suo interno si trovi direttamente `module.json`, quindi riavvia Foundry e attiva il modulo.
 
 SHA-256 dello ZIP
 
 ~~~text
-a38776653fef06b9fce7e8b2dfc01c59c7929205497ea9acee02e477a35ca391
+31c4fbb72066e14f51d7b6dd83fc9ee4b8ae4e190b93e277839b5deac4e4f891
 ~~~
 
 ## Crediti

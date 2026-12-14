@@ -1,8 +1,8 @@
 {
   "id": "daggerheart-necromante-it",
   "title": "Necromante · Daggerheart IT",
-  "version": "1.2.0",
-  "description": "Classe homebrew di Chapo the Dog in italiano. Include Veggente della Morte, Comandante dei Non Morti, registro dei Servitori e carte di sottoclasse.",
+  "version": "1.3.0",
+  "description": "Classe homebrew di Chapo the Dog in italiano, con due sottoclassi, registro dei Servitori e carte. Include anche la comunità La Veglia di Ossidiana e il suo Protocollo di Rianimazione.",
   "authors": [
     {
       "name": "Necromante · Adattamento italiano per il tavolo"
@@ -54,6 +54,17 @@
       }
     },
     {
+      "name": "communities",
+      "label": "Comunità e privilegi",
+      "type": "Item",
+      "path": "packs/communities",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
       "name": "servitori",
       "label": "Avanzamenti dei Servitori",
       "type": "Item",
@@ -96,6 +107,7 @@
         "guida",
         "classes",
         "subclasses",
+        "communities",
         "servitori",
         "pedine"
       ]
@@ -103,5 +115,5 @@
   ],
   "url": "https://github.com/DonGabrio/daggerheart-necromante-it",
   "manifest": "https://raw.githubusercontent.com/DonGabrio/daggerheart-necromante-it/main/module.json",
-  "download": "https://raw.githubusercontent.com/DonGabrio/daggerheart-necromante-it/main/daggerheart-necromante-it-1.2.0.zip"
+  "download": "https://raw.githubusercontent.com/DonGabrio/daggerheart-necromante-it/main/daggerheart-necromante-it-1.3.0.zip"
 }
